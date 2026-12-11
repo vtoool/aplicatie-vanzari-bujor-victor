@@ -1,0 +1,66 @@
+OK   verifica text: 'Număr de produse: 8' in ['Evidența vânzărilor', 'Evidența vânzărilor', 'Produse • Cumpărători • Vânzări', 'Număr de produse: 8', 'Număr de cumpărători: 4', 'Număr de vânzări: 6', 'Valoarea totală a vânzărilor: 21181,90 MDL', 'Stoc scăzut (≤ 5 buc.): Pâine integrală 500 g (1 buc.); Telefon Samsung Galaxy A55 (2 buc.); Aspirator Philips (2 buc.)', '3 din 8 produse au stoc scăzut (38%).', 'PRODUSE', 'CUMPĂRĂTORI', 'VÂNZĂRI (ISTORIC)', 'ÎNREGISTRARE VÂNZARE', 'DESPRE APLICAȚIE']
+[dashboard_counts] -> PASS
+OK   verifica text: 'Valoarea totală' in ['Evidența vânzărilor', 'Evidența vânzărilor', 'Produse • Cumpărători • Vânzări', 'Număr de produse: 8', 'Număr de cumpărători: 4', 'Număr de vânzări: 6', 'Valoarea totală a vânzărilor: 21181,90 MDL', 'Stoc scăzut (≤ 5 buc.): Pâine integrală 500 g (1 buc.); Telefon Samsung Galaxy A55 (2 buc.); Aspirator Philips (2 buc.)', '3 din 8 produse au stoc scăzut (38%).', 'PRODUSE', 'CUMPĂRĂTORI', 'VÂNZĂRI (ISTORIC)', 'ÎNREGISTRARE VÂNZARE', 'DESPRE APLICAȚIE']
+[dashboard_total] -> PASS
+screenshot: 01_dashboard.png (195277 bytes)
+OK   verifica text: 'Laptop ASUS Vivobook 15' in ['Produse', 'Caută produs după nume…', 'Toate categoriile', 'Doar disponibile', 'Stoc scăzut (≤ 5)', '8 produse afișate (din 8)', 'Aspirator Philips', 'Electrocasnice', '2499,00 MDL  •  Stoc: 2  (stoc scăzut)', 'Caiet A5, 96 de foi', 'Papetărie', '18,00 MDL  •  Stoc: 115', 'Lapte integral 1 l', 'Alimente', '21,50 MDL  •  Stoc: 30', 'Laptop ASUS Vivobook 15', 'Tehnică', '12999,00 MDL  •  Stoc: 7', 'Pâine integrală 500 g', 'Alimente', '9,90 MDL  •  Stoc: 1  (stoc scăzut)', 'Scaun de birou', 'Mobilă', '1599,00 MDL  •  Stoc: 6', 'ADAUGĂ PRODUS']
+[product_list] -> PASS
+screenshot: 02_product_list.png (210962 bytes)
+OK   verifica text: '12999,00 MDL' in ['Detalii produs', 'Laptop ASUS Vivobook 15', 'Tehnică', 'Preț unitar: 12999,00 MDL', 'Stoc disponibil: 7 buc.', 'Nivelul stocului este suficient.', 'Descriere: Procesor Intel Core i5, 16 GB RAM, 512 GB SSD', 'MODIFICĂ PRODUSUL', 'ȘTERGE PRODUSUL']
+[product_detail_intent] -> PASS
+screenshot: 03_product_detail.png (103321 bytes)
+OK   validare: formularul ramane deschis la nume gol (eroarea se vede in captura)
+[product_validation_empty_name] -> PASS
+screenshot: 04_product_form_invalid.png (110328 bytes)
+OK   verifica text: 'ProdusTestQA' in ['Produse', 'Caută produs după nume…', 'Toate categoriile', 'Doar disponibile', 'Stoc scăzut (≤ 5)', '9 produse afișate (din 9)', 'Aspirator Philips', 'Electrocasnice', '2499,00 MDL  •  Stoc: 2  (stoc scăzut)', 'Caiet A5, 96 de foi', 'Papetărie', '18,00 MDL  •  Stoc: 115', 'Lapte integral 1 l', 'Alimente', '21,50 MDL  •  Stoc: 30', 'Laptop ASUS Vivobook 15', 'Tehnică', '12999,00 MDL  •  Stoc: 7', 'ProdusTestQA', 'Alimente', '1000,00 MDL  •  Stoc: 7', 'Pâine integrală 500 g', 'Alimente', '9,90 MDL  •  Stoc: 1  (stoc scăzut)', 'ADAUGĂ PRODUS']
+[product_added] -> PASS
+screenshot: 05_product_list_after_add.png (223300 bytes)
+OK   verifica text: 'Ana Popescu' in ['Cumpărători', 'Caută cumpărător după nume sau telefon…', '4 cumpărători afișați (din 4)', 'Ana Popescu', '060123456 • Persoană fizică', '2 vânzări', 'Elena Munteanu', '068555014 • Persoană fizică', '1 vânzări', 'Mihai Rusu', '069987654 • Persoană fizică', '1 vânzări', 'SRL Birotica Plus', '022123456 • Persoană juridică', '2 vânzări', 'ADAUGĂ CUMPĂRĂTOR']
+[customer_list] -> PASS
+screenshot: 06_customer_list.png (147548 bytes)
+OK   verifica text: 'VasileTest' in ['Cumpărători', 'Caută cumpărător după nume sau telefon…', '5 cumpărători afișați (din 5)', 'Ana Popescu', '060123456 • Persoană fizică', '2 vânzări', 'Elena Munteanu', '068555014 • Persoană fizică', '1 vânzări', 'Mihai Rusu', '069987654 • Persoană fizică', '1 vânzări', 'SRL Birotica Plus', '022123456 • Persoană juridică', '2 vânzări', 'VasileTest', '060999888 • Persoană fizică', '0 vânzări', 'ADAUGĂ CUMPĂRĂTOR']
+[customer_added] -> PASS
+screenshot: 07_customer_list_after_add.png (168340 bytes)
+screenshot: 08_sale_form.png (154215 bytes)
+OK   validare stoc: formularul ramane deschis la cantitate 999 (eroarea se vede in captura)
+[sale_overstock_rejected] -> PASS
+screenshot: 09_sale_form_overstock.png (199258 bytes)
+OK   verifica text: 'Valoare totală' in ['Înregistrare vânzare', 'Produsul *', 'Aspirator Philips', 'Preț unitar: 2499,00 MDL  •  Stoc disponibil: 2 buc.', 'Cumpărătorul *', 'Ana Popescu', 'Cantitatea cumpărată *', '2', 'Data vânzării *', '11.12.2026  (2026-12-11)', 'ALEGE DATA', 'Modalitatea de plată', 'Numerar', 'Card bancar', 'Aplică discount de 10%', 'Preț unitar: 2499,00 MDL', 'Subtotal: 4998,00 MDL', 'Discount (10%): 0,00 MDL', 'Valoare totală: 4998,00 MDL', 'SALVEAZĂ VÂNZAREA']
+[sale_calc_total] -> PASS
+screenshot: 10_datepicker.png (159745 bytes)
+datepicker OK apasat
+OK   verifica text: 'Discount (10%):' in ['Înregistrare vânzare', 'Produsul *', 'Aspirator Philips', 'Preț unitar: 2499,00 MDL  •  Stoc disponibil: 2 buc.', 'Cumpărătorul *', 'Ana Popescu', 'Cantitatea cumpărată *', '2', 'Data vânzării *', '11.12.2026  (2026-12-11)', 'ALEGE DATA', 'Modalitatea de plată', 'Numerar', 'Card bancar', 'Aplică discount de 10%', 'Preț unitar: 2499,00 MDL', 'Subtotal: 4998,00 MDL', 'Discount (10%): 499,80 MDL', 'Valoare totală: 4498,20 MDL', 'SALVEAZĂ VÂNZAREA']
+[sale_discount_calc] -> PASS
+screenshot: 11_sale_form_before_save.png (163342 bytes)
+OK   verifica text: 'Număr de vânzări: 7' in ['Evidența vânzărilor', 'Evidența vânzărilor', 'Produse • Cumpărători • Vânzări', 'Număr de produse: 9', 'Număr de cumpărători: 5', 'Număr de vânzări: 7', 'Valoarea totală a vânzărilor: 25680,10 MDL', 'Stoc scăzut (≤ 5 buc.): Aspirator Philips (0 buc.); Pâine integrală 500 g (1 buc.); Telefon Samsung Galaxy A55 (2 buc.)', '3 din 9 produse au stoc scăzut (33%).', 'PRODUSE', 'CUMPĂRĂTORI', 'VÂNZĂRI (ISTORIC)', 'ÎNREGISTRARE VÂNZARE', 'DESPRE APLICAȚIE']
+[sale_saved_back_on_main] -> PASS
+screenshot: 12_dashboard_after_sale.png (194573 bytes)
+OK   verifica text: 'Număr de produse: 9' in ['Evidența vânzărilor', 'Evidența vânzărilor', 'Produse • Cumpărători • Vânzări', 'Număr de produse: 9', 'Număr de cumpărători: 5', 'Număr de vânzări: 7', 'Valoarea totală a vânzărilor: 25680,10 MDL', 'Stoc scăzut (≤ 5 buc.): Aspirator Philips (0 buc.); Pâine integrală 500 g (1 buc.); Telefon Samsung Galaxy A55 (2 buc.)', '3 din 9 produse au stoc scăzut (33%).', 'PRODUSE', 'CUMPĂRĂTORI', 'VÂNZĂRI (ISTORIC)', 'ÎNREGISTRARE VÂNZARE', 'DESPRE APLICAȚIE']
+[persistence_products_9] -> PASS
+OK   verifica text: 'Număr de vânzări: 7' in ['Evidența vânzărilor', 'Evidența vânzărilor', 'Produse • Cumpărători • Vânzări', 'Număr de produse: 9', 'Număr de cumpărători: 5', 'Număr de vânzări: 7', 'Valoarea totală a vânzărilor: 25680,10 MDL', 'Stoc scăzut (≤ 5 buc.): Aspirator Philips (0 buc.); Pâine integrală 500 g (1 buc.); Telefon Samsung Galaxy A55 (2 buc.)', '3 din 9 produse au stoc scăzut (33%).', 'PRODUSE', 'CUMPĂRĂTORI', 'VÂNZĂRI (ISTORIC)', 'ÎNREGISTRARE VÂNZARE', 'DESPRE APLICAȚIE']
+[persistence_sales_7] -> PASS
+screenshot: 13_dashboard_after_restart.png (194458 bytes)
+screenshot: 14_sale_list.png (252870 bytes)
+OK   verifica text: 'Valoare totală' in ['Detalii vânzare', 'Aspirator Philips', 'Ana Popescu', 'Cantitate: 2 buc.', 'Preț unitar: 2499,00 MDL', 'Discount: 499,80 MDL', 'Valoare totală: 4498,20 MDL', 'Data: 11.12.2026', 'Plată: Numerar', 'MODIFICĂ VÂNZAREA', 'ȘTERGE VÂNZAREA']
+[sale_detail] -> PASS
+screenshot: 15_sale_detail.png (110007 bytes)
+screenshot: 16_delete_confirm_dialog.png (119761 bytes)
+delete sale flow problema: buton Sterge negasit
+crashes in logcat: 0
+
+=== REZULTATE ===
+dashboard_counts: PASS
+dashboard_total: PASS
+product_list: PASS
+product_detail_intent: PASS
+product_validation_empty_name: PASS
+product_added: PASS
+customer_list: PASS
+customer_added: PASS
+sale_overstock_rejected: PASS
+sale_calc_total: PASS
+sale_discount_calc: PASS
+sale_saved_back_on_main: PASS
+persistence_products_9: PASS
+persistence_sales_7: PASS
+sale_detail: PASS

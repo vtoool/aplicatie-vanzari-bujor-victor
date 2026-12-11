@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'md.ulim.evidentavanzarilor'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "md.ulim.evidentavanzarilor"
+        minSdk 24
+        // targetSdk 34: evitarea fortarii modului edge-to-edge din Android 15 (API 35),
+        // care ar ascunde continutul sub bara de aplicatie (AppCompat clasic).
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    implementation 'androidx.activity:activity:1.9.3'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+// Rezolva conflictul cunoscut dintre kotlin-stdlib 1.8.22 si modulele vechi
+// kotlin-stdlib-jdk7/jdk8 1.6.21 (clase duplicate in APK).
+configurations.configureEach {
+    resolutionStrategy {
+        force 'org.jetbrains.kotlin:kotlin-stdlib:1.8.22'
+        force 'org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22'
+        force 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22'
+    }
+}
+
+tasks.withType(Test).configureEach {
+    // Fara Robolectric: testele unitare vizeaza doar logica pura (bani, validare).
+    testLogging { events "passed", "failed" }
+}
